@@ -1,0 +1,11 @@
+//Sangeeth S ISP
+//conditional operator
+#include<stdio.h>
+void main()
+{
+    int x,y;
+    printf("enter x and y:");
+    scanf("%d%d",&x,&y);
+    y=(x>0)?1:(x==0)?0:-1;
+    printf("\ny is %d",y);
+}
